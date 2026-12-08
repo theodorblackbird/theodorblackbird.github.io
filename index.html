@@ -32,7 +32,13 @@
 
   <main class="wrap">
     <section class="intro" id="about">
-  <img class="intro__photo" src="/assets/me.jpg" alt="Photo of Théodor Lemerle" width="600" height="799">
+  <aside class="intro__side">
+    <img class="intro__photo" src="/assets/me.jpg" alt="Photo of Théodor Lemerle" width="600" height="799">
+    <ul class="intro__facts">
+      <li><a data-email data-u="theodorlemerle" data-d="gmail.com" href="#contact"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg><span>theodorlemerle at gmail dot com</span></a></li>
+      <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>Paris, France</span></li>
+    </ul>
+  </aside>
   <div class="intro__body">
     <h1>Théodor Lemerle</h1>
     <div class="prose">
@@ -44,9 +50,12 @@
         My thesis, <em>Toward Expressive and Long-Form Speech Synthesis</em>
         (<a href="https://www.youtube.com/live/Z8ZzRfT6MC0">defense video</a>), set out to build
         text-to-speech (TTS) models that can convincingly tell a story to a child.
-        We proposed methods for control of high-level attributes (eg. emotions, prosody) under scarce
-        annotated data regime. We also introduced architectures for stable synthesis with no measurable
-        degradation over hours of speech, while being fully streamable in text and audio.
+      </p>
+      <p>
+        We proposed methods to control high-level attributes such as emotion and prosody
+        when annotated data is scarce. We also introduced architectures that stay stable over
+        hours of speech with no measurable degradation, while being fully streamable in both
+        text and audio.
       </p>
       <p>
         Before that, I studied acoustics, signal processing and computer science for music
@@ -54,8 +63,8 @@
         computer science for machine learning at Sorbonne Université (<a href="https://m2a.lip6.fr/">M2A</a>).
       </p>
       <p>
-        My interests encompass: generative modeling, representation learning, efficient generation
-        (eg. fast, low-latency, streamable) with a particular focus on speech and TTS.
+        My research interests include generative modeling, representation learning and efficient
+        generation (fast, low-latency, streamable), with a particular focus on speech and TTS.
       </p>
     </div>
   </div>
